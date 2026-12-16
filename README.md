@@ -8,13 +8,15 @@ A remote MCP server that lets Claude find and load verified skills while you wor
 https://buyclaudeskills.ai/mcp
 ```
 
+Transport: Streamable HTTP. Sign-in: OAuth 2.1 with PKCE. The server supports Claude's client ID metadata document (CIMD) and dynamic client registration (DCR), so you do not need your own OAuth client.
+
 Setup guide: https://buyclaudeskills.ai/connect
 
 ## 10 free skills of your choice
 
-Every account can unlock **10 skills for free**, chosen by you from the shop's own catalogue. Just ask Claude for a task: when a skill fits and you still have free picks, Claude offers it and adds it to your account only after you say yes. A free skill stays yours, with its updates.
+Every account can unlock **10 skills for free**, chosen from the shop's own catalogue. Just ask Claude for a task: when a skill fits and you still have free picks, Claude offers it and adds it to your account only after you say yes.
 
-You can earn more free skills by completing your profile and inviting friends. Free skills are used through the connector.
+You use your free skills, with their updates, during your free period; after it, buying any skill or joining the membership keeps them working with no conditions. You can earn more free skills by using the connector, rating skills you used and inviting friends. Free skills are used through the connector.
 
 With the All Skills membership, Claude can load every skill in the catalogue, in every conversation.
 
@@ -22,12 +24,13 @@ With the All Skills membership, Claude can load every skill in the catalogue, in
 
 **Claude on the web, desktop and mobile**
 
-1. Open Customize, then Connectors, and choose Add custom connector.
-2. Name it BuyClaudeSkills and paste `https://buyclaudeskills.ai/mcp`.
-3. Click Add, then Connect, sign in with your email and click Allow.
-4. In a chat, make sure the connector is on and describe your task.
+1. Go to Customize > Connectors (claude.ai/customize/connectors), click **+ Add** and choose **Add custom connector**.
+2. Paste `https://buyclaudeskills.ai/mcp` and click **Continue**. Claude fills in the name.
+3. Under **Sign-in method** choose **OAuth**. For the OAuth client, leave **Claude's OAuth client (CIMD)**, the recommended option; **automatic registration (DCR)** also works. Do not choose "your own OAuth client".
+4. Click **Add**, then **Connect**. Sign in to BuyClaudeSkills with your email and click **Allow**.
+5. In a chat, click **+**, then **Connectors**, turn BuyClaudeSkills on and describe your task.
 
-On a Team or Enterprise plan, an Owner adds the connector once in Organization settings, then Connectors.
+**Team or Enterprise:** an Owner adds it once in Organization settings > Connectors > **Add** > **Custom** > **Web**, with the same address and sign-in method. Each member then finds it in Customize > Connectors with the **Custom** label and clicks **Connect** with their own BuyClaudeSkills account.
 
 **Claude Code**
 
@@ -41,7 +44,7 @@ Then type `/mcp` and choose BuyClaudeSkills to sign in.
 
 - Search the catalogue and see a skill's details
 - Load a skill you own, or any skill with the membership
-- Unlock one of your 10 free skills (only after you say yes)
+- Unlock one of your free skills (only after you say yes)
 - Check your library, balance and membership
 - Rate a skill you used
 
@@ -57,7 +60,7 @@ Claude always asks before spending anything: purchases and paid tools need your 
 
 ## Privacy
 
-The connector receives only the request Claude sends to it (for example, the task to search for). It does not read your conversations. Skills used through the connector are licensed for use inside Claude only.
+The connector receives only the request Claude sends to it (for example, the task to search for). It does not read your conversations. Skills used through the connector are licensed for use inside Claude only. One account is for one person: one connected Claude and one signed-in browser at a time.
 
 Terms: https://buyclaudeskills.ai/legal/terms · Privacy: https://buyclaudeskills.ai/legal/privacy · Contact: buyclaudeskills@buyclaudeskills.ai
 
@@ -67,4 +70,16 @@ BuyClaudeSkills is an independent shop and is not affiliated with Anthropic. Cla
 
 ## En español
 
-Conector MCP remoto para Claude: Claude busca y carga skills verificadas mientras trabajas. Dirección: `https://buyclaudeskills.ai/mcp`. Cada cuenta puede elegir **10 skills gratis** del catálogo de la tienda; Claude te las ofrece y solo las añade cuando dices que sí. Guía: https://buyclaudeskills.ai/connect
+Conector MCP remoto para Claude: Claude busca y carga skills verificadas mientras trabajas. Dirección: `https://buyclaudeskills.ai/mcp`. Cada cuenta puede elegir **10 skills gratis** del catálogo de la tienda; Claude te las ofrece y solo las añade cuando dices que sí. Las usas, con sus actualizaciones, durante tu periodo gratis; después, si compras cualquier skill o te haces socio, siguen funcionando sin condiciones.
+
+**Cómo añadirlo en Claude:**
+
+1. Ve a Personalizar > Conectores (claude.ai/customize/connectors), pulsa **+ Añadir** y elige **Añadir conector personalizado**.
+2. Pega la dirección y pulsa **Continuar**. El nombre lo rellena Claude.
+3. En **Método de inicio de sesión** elige **OAuth**. Como cliente, deja **Cliente OAuth de Claude (CIMD)**, que es lo recomendado; **Registro automático (DCR)** también funciona. No elijas «Tu propio cliente OAuth».
+4. Pulsa **Agregar** y después **Conectar**. Inicia sesión con tu correo y pulsa **Permitir**.
+5. En un chat, pulsa **+** > **Conectores** y activa BuyClaudeSkills.
+
+En Team o Enterprise, un propietario lo añade en Configuración de la organización > Conectores > **Añadir** > **Personalizado** > **Web**; después cada miembro pulsa **Conectar** con su propia cuenta.
+
+Guía: https://buyclaudeskills.ai/connect
