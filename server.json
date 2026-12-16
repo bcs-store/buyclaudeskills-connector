@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.bcs-store/buyclaudeskills",
+  "title": "BuyClaudeSkills",
+  "description": "Add the connector and choose 10 free Claude skills. Independent, not affiliated with Anthropic.",
+  "version": "1.0.0",
+  "repository": { "url": "https://github.com/bcs-store/buyclaudeskills-connector", "source": "github" },
+  "remotes": [ { "type": "streamable-http", "url": "https://buyclaudeskills.ai/mcp" } ]
+}
