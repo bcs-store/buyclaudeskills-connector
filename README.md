@@ -40,6 +40,29 @@ claude mcp add --transport http buyclaudeskills https://buyclaudeskills.ai/mcp
 
 Then type `/mcp` and choose BuyClaudeSkills to sign in.
 
+**Cline (VS Code)**
+
+Open Cline > MCP Servers > Remote Servers and add:
+
+- Server Name: `BuyClaudeSkills`
+- Server URL: `https://buyclaudeskills.ai/mcp`
+- Transport: Streamable HTTP
+
+Or add it to `cline_mcp_settings.json`:
+
+```json
+{
+  "mcpServers": {
+    "BuyClaudeSkills": {
+      "type": "streamableHttp",
+      "url": "https://buyclaudeskills.ai/mcp"
+    }
+  }
+}
+```
+
+Then click **Authenticate** next to the server: your browser opens to sign in to BuyClaudeSkills (OAuth 2.1 with PKCE and dynamic client registration; no API key needed). Sign in with your email and click **Allow**. The tools (`search_skills`, `get_skill`, `load_skill`...) appear under the server. Step-by-step notes for AI agents: [llms-install.md](llms-install.md).
+
 ## What Claude can do with it
 
 - Search the catalogue and see a skill's details
