@@ -12,13 +12,13 @@ Transport: Streamable HTTP. Sign-in: OAuth 2.1 with PKCE. The server supports Cl
 
 Setup guide: https://buyclaudeskills.ai/connect
 
-## 10 free skills of your choice
+## A free month with every skill
 
-Every account can unlock **10 skills for free**, chosen from the shop's own catalogue. Just ask Claude for a task: when a skill fits and you still have free picks, Claude offers it and adds it to your account only after you say yes.
+Every account gets a **free month**: for 30 days from the first use of the connector, Claude can use every skill of the shop's own catalogue, with nothing to choose. Skills by independent developers are included only if their developer chose to. Skills are used inside Claude through the connector and are never downloads.
 
-You use your free skills, with their updates, during your free period; after it, buying any skill or joining the membership keeps them working with no conditions. You can earn more free skills by using the connector, rating skills you used and inviting friends. Free skills are used through the connector.
+After the free month, what you buy keeps working and each purchase lets you choose 3 free skills (a pack counts as one purchase). You can also earn free skills by using the connector, rating skills you used, inviting friends, following the shop and doing voluntary tasks; those count while you accept our emails. Up to 12 free skills in total.
 
-With the All Skills membership, Claude can load every skill in the catalogue, in every conversation.
+With the All Skills membership, Claude can load every skill in the catalogue, in every conversation. Your first membership has 10 % off its first year.
 
 ## Add it to Claude
 
@@ -66,8 +66,8 @@ Then click **Authenticate** next to the server: your browser opens to sign in to
 ## What Claude can do with it
 
 - Search the catalogue and see a skill's details
-- Load a skill you own, or any skill with the membership
-- Unlock one of your free skills (only after you say yes)
+- Load any skill during the free month or with the membership, and always the ones you own
+- Choose one of your free skills after the free month (only after you say yes)
 - Check your library, balance and membership
 - Rate a skill you used
 
@@ -93,7 +93,7 @@ BuyClaudeSkills is an independent shop and is not affiliated with Anthropic. Cla
 
 ## En español
 
-Conector MCP remoto para Claude: Claude busca y carga skills verificadas mientras trabajas. Dirección: `https://buyclaudeskills.ai/mcp`. Cada cuenta puede elegir **10 skills gratis** del catálogo de la tienda; Claude te las ofrece y solo las añade cuando dices que sí. Las usas, con sus actualizaciones, durante tu periodo gratis; después, si compras cualquier skill o te haces socio, siguen funcionando sin condiciones.
+Conector MCP remoto para Claude: Claude busca y carga skills verificadas mientras trabajas. Dirección: `https://buyclaudeskills.ai/mcp`. Cada cuenta tiene **un mes gratis** (30 días desde el primer uso del conector) con todas las skills del catálogo propio de la tienda dentro de Claude, sin elegir nada y sin descargas. Después, lo que compras sigue funcionando y con cada compra eliges 3 skills gratis (un pack cuenta como una compra). También puedes ganar skills gratis usando el conector, valorando skills, invitando a amigos, siguiéndonos y con tareas voluntarias, mientras aceptes nuestros correos. En total, hasta 12.
 
 **Cómo añadirlo en Claude:**
 
